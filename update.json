@@ -1,0 +1,15 @@
+{
+ "versionCode": 4,
+ "versionName": "1.3",
+ "notes": "1.3：內建更新來源，之後按「檢查 app 新版」就會自動找到新版。",
+ "apks": {
+  "arm64-v8a": {
+   "url": "https://raw.githubusercontent.com/k123456787878-creator/QQ24h/main/apk/VideoDL-1.3-arm64-v8a.apk",
+   "sha256": "3bb1bea04b46d7901540dc981828aed9e5c12f5c0659c7c85ba2d4b56b54c21a"
+  },
+  "armeabi-v7a": {
+   "url": "https://raw.githubusercontent.com/k123456787878-creator/QQ24h/main/apk/VideoDL-1.3-armeabi-v7a.apk",
+   "sha256": "0917fe52e146a2987378646c37ea3eb81ca0268fefb4b1fd646c65859c6fecae"
+  }
+ }
+}
