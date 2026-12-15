@@ -1,15 +1,15 @@
 {
- "versionCode": 4,
- "versionName": "1.3",
- "notes": "1.3：內建更新來源，之後按「檢查 app 新版」就會自動找到新版。",
+ "versionCode": 5,
+ "versionName": "1.4",
+ "notes": "1.4：可以下載 Suno 歌曲（公開歌曲的 MP3，用歌名存檔）。",
  "apks": {
   "arm64-v8a": {
-   "url": "https://raw.githubusercontent.com/k123456787878-creator/QQ24h/main/apk/VideoDL-1.3-arm64-v8a.apk",
-   "sha256": "3bb1bea04b46d7901540dc981828aed9e5c12f5c0659c7c85ba2d4b56b54c21a"
+   "url": "https://raw.githubusercontent.com/k123456787878-creator/QQ24h/main/apk/VideoDL-1.4-arm64-v8a.apk",
+   "sha256": "1f83591a85bde76bf6703abe7673c7641d8a13a5f4fb117dc9eb641321c73ba0"
   },
   "armeabi-v7a": {
-   "url": "https://raw.githubusercontent.com/k123456787878-creator/QQ24h/main/apk/VideoDL-1.3-armeabi-v7a.apk",
-   "sha256": "0917fe52e146a2987378646c37ea3eb81ca0268fefb4b1fd646c65859c6fecae"
+   "url": "https://raw.githubusercontent.com/k123456787878-creator/QQ24h/main/apk/VideoDL-1.4-armeabi-v7a.apk",
+   "sha256": "997a0a1b0e0c4ea5a62605c0029f9c3ebe845b080ff9a1b043c0d454ac6ed716"
   }
  }
 }
